@@ -8,6 +8,7 @@ export const en = {
     problem: "The problem",
     sources: "Sources",
     docs: "Docs",
+    faq: "FAQ",
     start: "Start a case",
     demo: "Try a sample",
     theme: "Theme",
@@ -18,7 +19,7 @@ export const en = {
     home: "Home",
     menu: "Menu",
     closeMenu: "Close menu",
-    footerCase: "My cases are stored only on this computer.",
+    footerCase: "Your case is kept only for the period you choose. You can delete it at any time.",
   },
   landing: {
     eyebrow: "For wrong-item deliveries in Bangladesh",
@@ -111,6 +112,40 @@ export const en = {
       t4d: "AinPath drafts. You review, edit and submit. A qualified person should review any live matter.",
       limit: "Not legal advice. Demo uses fictional records. No partnership with any platform or authority is claimed.",
     },
+    faq: {
+      title: "Questions people ask first.",
+      lead: "Short answers about what AinPath does, and what it leaves to you.",
+      items: {
+        advice: {
+          q: "Is this legal advice?",
+          a: "No. AinPath organises your evidence and drafts next steps from the sources it cites. For a real dispute, have a qualified person review the draft.",
+        },
+        filing: {
+          q: "Does AinPath file the complaint for me?",
+          a: "No. It prepares a draft and a PDF. You check them, then submit them yourself to the marketplace or to the consumer rights directorate (DNCRP).",
+        },
+        cases: {
+          q: "Which problems does it cover?",
+          a: "Wrong-item deliveries from online marketplaces and Facebook shops in Bangladesh. For anything else, it tells you the case is out of scope and suggests a local legal review.",
+        },
+        documents: {
+          q: "What should I upload?",
+          a: "Whatever you have: the order confirmation, the chat, the delivery record, proof of payment, the rejection message and the seller's terms. PDF, image and text files work. Text and PDF files are read most reliably.",
+        },
+        sources: {
+          q: "How do I know a citation is real?",
+          a: "Each finding shows the quoted clause, its page and the source it relies on. Code checks that the quotes match your document and our saved source text. Sources marked as paraphrased still need checking against the official text.",
+        },
+        deadlines: {
+          q: "Why is a deadline sometimes missing?",
+          a: "A deadline depends on a date, such as the delivery date. If that date is missing, disputed or not yet confirmed, AinPath says so and does not guess.",
+        },
+        privacy: {
+          q: "What happens to my documents?",
+          a: "They are stored with your case for the period you choose. Cloud AI reads your own case only if you allow it, and common personal identifiers such as phone numbers are masked first. You can delete the case and its files at any time.",
+        },
+      },
+    },
     ctaBandTitle: "Ready to see your next step?",
     ctaBandSub: "A sample case takes about two minutes.",
   },
@@ -157,8 +192,8 @@ export const en = {
   consent: {
     title: "Before we continue",
     lead: "AinPath reads your story and documents to draft next steps. It is not a law firm and never files for you.",
-    local: "Local only (this device / laptop)",
-    cloud: "Cloud processing (regional — Mumbai asia-south1)",
+    local: "Local processing (case text stays on the AinPath server)",
+    cloud: "Cloud AI (Groq may process redacted case text outside Bangladesh)",
     retention: "Keep my case for",
     days1: "24 hours",
     days7: "7 days",
@@ -500,6 +535,9 @@ export const en = {
     tryAgainLater: "Please try again in a moment.",
   },
   footer: {
+    tagline: "From a wrong delivery to a clear next step.",
+    explore: "Explore",
+    begin: "Get started",
     line1: "AinPath is a demonstration built for the International AI Builders Congress 2026.",
     line2: "Not legal advice. Fictional records only. No partnership with any platform or authority is claimed.",
   },
@@ -518,6 +556,7 @@ export const bn: Dict = {
     problem: "সমস্যাটা কী",
     sources: "উৎস",
     docs: "ডকস",
+    faq: "প্রশ্নোত্তর",
     start: "কেস শুরু করুন",
     demo: "নমুনা দেখুন",
     theme: "থিম",
@@ -528,7 +567,7 @@ export const bn: Dict = {
     home: "হোম",
     menu: "মেনু",
     closeMenu: "মেনু বন্ধ",
-    footerCase: "আপনার কেস শুধু এই কম্পিউটারেই থাকে।",
+    footerCase: "আপনার বেছে নেওয়া সময় পর্যন্তই কেসটি রাখা হয়। যেকোনো সময় মুছে ফেলতে পারেন।",
   },
   landing: {
     eyebrow: "বাংলাদেশে ভুল পণ্য ডেলিভারির জন্য",
@@ -621,6 +660,40 @@ export const bn: Dict = {
       t4d: "আইনপথ খসড়া বানায়। আপনি দেখেন, সম্পাদনা করেন ও জমা দেন। বাস্তব মামলায় যোগ্য কাউকে দিয়ে পর্যালোচনা করান।",
       limit: "আইনি পরামর্শ নয়। ডেমোতে কাল্পনিক রেকর্ড ব্যবহৃত। কোনো প্ল্যাটফর্ম বা কর্তৃপক্ষের সঙ্গে অংশীদারিত্ব দাবি করা হচ্ছে না।",
     },
+    faq: {
+      title: "শুরুতেই যা জানতে চান।",
+      lead: "আইনপথ কী করে আর কোন কাজটি আপনার, তার সংক্ষিপ্ত উত্তর।",
+      items: {
+        advice: {
+          q: "এটি কি আইনি পরামর্শ?",
+          a: "না। আইনপথ আপনার প্রমাণ গুছিয়ে দেয় এবং উল্লেখ করা উৎসের ভিত্তিতে পরের ধাপের খসড়া বানায়। বাস্তব বিরোধে যোগ্য কাউকে দিয়ে খসড়াটি পর্যালোচনা করান।",
+        },
+        filing: {
+          q: "আইনপথ কি আমার হয়ে অভিযোগ জমা দেয়?",
+          a: "না। এটি খসড়া ও পিডিএফ তৈরি করে। আপনি দেখে নিয়ে নিজেই মার্কেটপ্লেসে বা জাতীয় ভোক্তা-অধিকার সংরক্ষণ অধিদপ্তরে (ডিএনসিআরপি) জমা দেন।",
+        },
+        cases: {
+          q: "কোন ধরনের সমস্যায় কাজ করে?",
+          a: "বাংলাদেশের অনলাইন মার্কেটপ্লেস ও ফেসবুক শপ থেকে ভুল পণ্য পাওয়ার ক্ষেত্রে। অন্য কিছু হলে জানিয়ে দেয় যে বিষয়টি আওতার বাইরে এবং স্থানীয় আইনি পর্যালোচনার পরামর্শ দেয়।",
+        },
+        documents: {
+          q: "কী কী আপলোড করব?",
+          a: "যা আছে তা-ই দিন: অর্ডার কনফার্মেশন, চ্যাট, ডেলিভারির রেকর্ড, পেমেন্টের প্রমাণ, বাতিলের বার্তা ও বিক্রেতার শর্তাবলি। পিডিএফ, ছবি ও টেক্সট ফাইল চলে। টেক্সট ও পিডিএফ সবচেয়ে নির্ভুলভাবে পড়া যায়।",
+        },
+        sources: {
+          q: "উদ্ধৃতি আসল কি না বুঝব কীভাবে?",
+          a: "প্রতিটি পর্যবেক্ষণে উদ্ধৃত ধারা, পৃষ্ঠা নম্বর ও উৎস দেখানো হয়। উদ্ধৃতিগুলো আপনার নথি ও আমাদের সংরক্ষিত উৎসের সঙ্গে মেলে কি না, কোড তা যাচাই করে। সারসংক্ষেপ হিসেবে চিহ্নিত উৎস সরকারি পাঠের সঙ্গে মিলিয়ে নিতে হবে।",
+        },
+        deadlines: {
+          q: "কখনো কখনো সময়সীমা দেখায় না কেন?",
+          a: "সময়সীমা নির্ভর করে একটি তারিখের ওপর, যেমন ডেলিভারির তারিখ। তারিখটি না থাকলে, বিতর্কিত হলে বা নিশ্চিত না করা হলে আইনপথ তা জানিয়ে দেয়, অনুমান করে না।",
+        },
+        privacy: {
+          q: "আমার নথির কী হয়?",
+          a: "আপনার বেছে নেওয়া সময় পর্যন্ত নথি কেসের সঙ্গে সংরক্ষিত থাকে। আপনি অনুমতি দিলেই কেবল ক্লাউড এআই আপনার নিজের কেস পড়ে, আর তার আগে ফোন নম্বরের মতো সাধারণ ব্যক্তিগত তথ্য ঢেকে দেওয়া হয়। কেস ও ফাইল যেকোনো সময় মুছে ফেলতে পারেন।",
+        },
+      },
+    },
     ctaBandTitle: "আপনার পরের ধাপ দেখতে প্রস্তুত?",
     ctaBandSub: "নমুনা কেসে প্রায় দুই মিনিট লাগে।",
   },
@@ -667,8 +740,8 @@ export const bn: Dict = {
   consent: {
     title: "এগোনোর আগে",
     lead: "আইনপথ আপনার গল্প ও নথি পড়ে পরের ধাপের খসড়া করে। এটি আইন ফার্ম নয় এবং আপনার হয়ে জমা দেয় না।",
-    local: "শুধু লোকাল (এই ডিভাইস / ল্যাপটপ)",
-    cloud: "ক্লাউড প্রসেসিং (রিজিওনাল — মুম্বাই asia-south1)",
+    local: "লোকাল প্রসেসিং (কেসের লেখা আইনপথ সার্ভারে থাকে)",
+    cloud: "ক্লাউড এআই (গোপনীয় তথ্য সরানো কেসের লেখা Groq বাংলাদেশের বাইরে প্রক্রিয়া করতে পারে)",
     retention: "কেস রাখার সময়",
     days1: "২৪ ঘণ্টা",
     days7: "৭ দিন",
@@ -1010,6 +1083,9 @@ export const bn: Dict = {
     tryAgainLater: "একটু পরে আবার চেষ্টা করুন।",
   },
   footer: {
+    tagline: "ভুল ডেলিভারি থেকে স্পষ্ট পরের ধাপে।",
+    explore: "ঘুরে দেখুন",
+    begin: "শুরু করুন",
     line1: "আইনপথ ইন্টারন্যাশনাল এআই বিল্ডারস কংগ্রেস ২০২৬-এর জন্য বানানো একটি ডেমো।",
     line2: "আইনি পরামর্শ নয়। শুধু কাল্পনিক রেকর্ড। কোনো প্ল্যাটফর্ম বা কর্তৃপক্ষের সঙ্গে অংশীদারিত্ব দাবি করা হচ্ছে না।",
   },

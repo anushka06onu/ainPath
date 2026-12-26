@@ -7,6 +7,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { BrandMark } from "@/components/brand";
 import { Hero } from "@/components/hero";
+import { FaqSection } from "@/components/faq-section";
 import { Reveal, RevealItem } from "@/components/reveal";
 import { Button } from "@/components/ui/button";
 import { Stamp } from "@/components/stamp";
@@ -275,6 +276,8 @@ export default function HomePage() {
             </Reveal>
           </div>
         </section>
+
+        <FaqSection />
 
         {/* CTA */}
         <section className="relative overflow-hidden bg-primary text-primary-foreground">
